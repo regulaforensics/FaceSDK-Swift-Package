@@ -20,8 +20,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "FaceSDK",
-            url: "https://pods.regulaforensics.com/Nightly/FaceSDKNightly/8.5.5474/FaceSDKNightly-8.5.5474.zip",
-            checksum: "2cbbbc9e87d0661eb0cf51a6572c7ad479897dc7958a6bf17f61c54dddd1794f"),
+            url: "https://pods.regulaforensics.com/Nightly/FaceSDKNightly/8.6.5475/FaceSDKNightly-8.6.5475.zip",
+            checksum: "1bd25af5f77a01606a0ff2b221742a8d3dad044bdbb0412af9b7d14b8fd9ca26"),
         .target(
             name: "\(packageName)Common",
             dependencies: [
