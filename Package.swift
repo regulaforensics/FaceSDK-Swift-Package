@@ -15,13 +15,13 @@ let package = Package(
         .package(
             name: "RegulaCommon",
             url: "https://github.com/regulaforensics/RegulaCommon-Swift-Package.git",
-            .exact("9.12.3229-rc")),
+            .exact("9.13.3226-rc")),
     ],
     targets: [
         .binaryTarget(
             name: "FaceSDK",
-            url: "https://pods.regulaforensics.com/Stage/FaceSDKStage/8.6.5603/FaceSDKStage-8.6.5603.zip",
-            checksum: "d63af93ec69fffda40f0560274b043f8f575555ac58262091323458692f57e12"),
+            url: "https://pods.regulaforensics.com/Stage/FaceSDKStage/8.6.5604/FaceSDKStage-8.6.5604.zip",
+            checksum: "fe8b7e320954d7d7be39810c566bb0bea12bb708d04bc89e0f1c8d47a2be81a1"),
         .target(
             name: "\(packageName)Common",
             dependencies: [
